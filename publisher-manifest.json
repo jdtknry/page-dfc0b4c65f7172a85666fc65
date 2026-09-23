@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6da38471bc0808cf9d0b9263",
+  "owner": "jdtknry",
+  "repo": "page-dfc0b4c65f7172a85666fc65",
+  "title": "UMAX35",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "dfc0b4c65f7172a85666fc65",
+      "a": "UMAX35",
+      "b": "机场官网线路发布页",
+      "entity": "UMAX35",
+      "brand": "UMAX35",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "65d7052a9f937affd478cc11aa03129041223a5199ea1a544e662480febc09ca",
+      "content": {
+        "primary_entity": "UMAX35",
+        "keyword1": "UMAX35",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "挑选客户端时优先考虑设备系统与订阅格式的匹配度。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "从月度或年度方案中选定一档，然后在客户端里完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好套餐即刻启用",
+          "AI_DESCRIPTION": "，UMAX35 提供基础版、旗舰版与团队版三档订阅，按月或按年计费，覆盖从个人轻量使用到多设备团队协作的场景。基础版适合单人或少量设备，旗舰版增加流量并优化专线体验，团队版面向多终端和定制路由需求。选择时先确认设备数量、月流量预期与流媒体或游戏加速需求，再对应订阅周期决定月付或年付。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按年付分别约 ¥150、¥350、¥850。按设备数量和流量预期选择即可。",
+          "AI_FAQ_ANSWER_2": "可参考 UMAX35 的节点分组与客户端文档。普通线路适合日常浏览，IPLC 专线在游戏和实时互动中延迟表现更稳。建议先订阅基础版测试本地网络与常用节点，再按体验升级。",
+          "AI_FAQ_ANSWER_3": "在同一账号内，套餐的设备额度以所选档位为准。基础版 3 台、旗舰版 5 台、团队版 20 台。如需更多设备，可选择团队版，或在客户端中合理分配已登录设备。",
+          "AI_FAQ_ANSWER_4": "月付灵活、适合短期试用；年付折算到每月更省，基础版约 ¥12.5/月。如果确认长期使用，年付旗舰版约 ¥29/月，兼顾流量与专线加速。可先月付再决定是否转年付。",
+          "AI_FAQ_ANSWER_5": "常见组合是手机、电脑各装一个客户端，订阅导入后用同一账号登录。旗舰版 5 台设备可覆盖手机、平板、笔记本与备用机。团队版 20 台适合多成员或多终端并行使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "怎么判断自己适合普通线路还是专线？",
+          "AI_FAQ_QUESTION_3": "同一账号可以同时登录多少台设备？",
+          "AI_FAQ_QUESTION_4": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "常用设备应该怎么搭配客户端？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题",
+          "AI_FEATURES_INTRO": "从套餐匹配到订阅落地，关注三点即可顺畅使用。",
+          "AI_FEATURES_TITLE": "订阅前可对照的要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/3 台设备适合轻量；旗舰版 300GB/5 台设备兼顾流媒体与游戏；团队版 1000GB/20 台设备面向多终端。",
+          "AI_FEATURE_TEXT_2": "按年付比按月付更省：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用可优先考虑年付。",
+          "AI_FEATURE_TEXT_3": "手机、电脑、平板分别使用对应客户端，同一账号导入订阅后即可在设备额度内使用。",
+          "AI_FEATURE_TITLE_1": "按流量与设备数选档",
+          "AI_FEATURE_TITLE_2": "订阅周期决定成本",
+          "AI_FEATURE_TITLE_3": "客户端与设备匹配",
+          "AI_GUIDE_INTRO": "先明确使用需求，再对照适配条件，最后按客户端文档完成订阅导入。",
+          "AI_GUIDE_TITLE": "三步启用 UMAX35",
+          "AI_HERO_INTRO": "UMAX35 提供三档海外加速订阅，从基础版到团队版覆盖不同流量与设备规模。按月或按年计费，配合常用客户端即可导入订阅并选择节点，满足日常浏览、流媒体与游戏加速等场景。",
+          "AI_HERO_SUBTITLE": "选对套餐，顺畅连接",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付折算月费更低",
+          "AI_HIGHLIGHT_3": "多平台客户端订阅导入",
+          "AI_PLANS_INTRO": "基础版 ¥15/月 100GB、3 台设备；旗舰版 ¥35/月 300GB、5 台设备并含 IPLC 专线；团队版 ¥85/月 1000GB、20 台设备，可选企业定制路由。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "梳理主要用途是浏览、流媒体还是游戏，统计同时在线设备数量与月流量预期。",
+          "AI_STEP_TEXT_2": "确认设备操作系统，找到对应的客户端版本，并了解订阅格式与节点分组说明。",
+          "AI_STEP_TEXT_3": "将订阅信息导入客户端，按文档完成节点选择与连接测试，再根据体验调整套餐。",
+          "AI_STEP_TITLE_1": "明确使用需求",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "UMAX35 套餐与设备指南"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xilinrc.cn",
+    "host": "xilinrc.cn"
+  },
+  "file_hashes": {
+    "index.html": "a53d895d26f68e7a10f0c3fd3b7b8cb416a304f14d8267d554b4c1078fbe11fc",
+    "sitemap.xml": "c4a57e3e259c519ec7c7335047c17aa3273b95d8eda70cd3a0bde0440a484689",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "013198c80b5a88fed70eaaf679a10d6d0342f1228a67c6dfb6798cd4bf56a267",
+    "robots.txt": "6b5d13e26cbb82851f5d600dbb0b5a762e0b514aeb934973bac7e36997d1ab24",
+    "a76a951b74bae6144f47529ec0a3e69b.txt": "9362fe72f52add7bf890c4778e3ba78f733658183e191a7fd8e291a3bf5f96c6"
+  },
+  "revision": "3c9a964efb0c9ab68f861f07505a159d91f795399617e7c1e9f3602a0b5415b4"
+}
